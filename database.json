@@ -1,0 +1,69 @@
+{
+  "/": {
+    "content": [
+      {
+        "type": "Hero",
+        "props": {
+          "title": "Welcome to Puck University",
+          "description": "Shaping the future through excellence in education, research, and innovation.",
+          "ctaText": "Apply Now",
+          "ctaLink": "/apply",
+          "id": "Hero-1"
+        }
+      },
+      {
+        "type": "Stats",
+        "props": {
+          "items": [
+            {
+              "number": "15k+",
+              "label": "Students"
+            },
+            {
+              "number": "120+",
+              "label": "Programs"
+            },
+            {
+              "number": "95%",
+              "label": "Employment Rate"
+            }
+          ],
+          "id": "Stats-1"
+        }
+      },
+      {
+        "type": "ProgramList",
+        "props": {
+          "title": "Our Programs",
+          "programs": [
+            {
+              "title": "Computer Science",
+              "description": "Master the technology of tomorrow with our cutting-edge curriculum."
+            },
+            {
+              "title": "Business Administration",
+              "description": "Develop leadership skills and strategic thinking for the global market."
+            },
+            {
+              "title": "Fine Arts",
+              "description": "Explore your creativity in a supportive and inspiring environment."
+            }
+          ],
+          "id": "ProgramList-1"
+        }
+      },
+      {
+        "type": "Footer",
+        "props": {
+          "text": "© 2025 Puck University. All rights reserved.",
+          "id": "Footer-1"
+        }
+      }
+    ],
+    "root": {
+      "props": {
+        "title": "Puck University"
+      }
+    }
+  }
+}
